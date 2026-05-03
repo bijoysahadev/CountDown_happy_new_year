@@ -1,0 +1,30 @@
+# 🎉 New Year Countdown 2027
+
+A sleek, responsive, and dynamic countdown timer built with **Vanilla JavaScript**, **CSS3**, and **HTML5**. This project features a real-time clock that transitions from 24-hour to 12-hour format and dynamically updates the target year.
+
+## 🚀 Live Demo
+[Insert your GitHub Pages or Netlify link here]
+
+## ✨ Features
+- **12-Hour Clock Format:** Automatically converts standard 24-hour time to a user-friendly 12-hour format with AM/PM logic.
+- **Dynamic Date Mapping:** Uses custom JavaScript arrays to display full names for Months and Days of the week (e.g., "Wednesday", "September").
+- **Fully Responsive Design:** Optimized for mobile, tablet, and desktop using CSS Flexbox and Media Queries.
+- **Future-Proof Logic:** Automatically detects the current year and sets the countdown target to January 1st of the following year.
+- **Zero Latency:** The UI populates immediately upon page load, avoiding the common 1-second `setInterval` delay.
+
+## 🛠️ Tech Stack
+- **Frontend:** HTML5, CSS3 (Custom Flexbox Grid)
+- **Scripting:** JavaScript (ES6+)
+- **Tools:** VS Code, Git/GitHub
+
+## 📸 Preview
+![Project Screenshot](./images/Screenshot%202026-05-03%20204457.png) 
+
+
+## 📂 Project Structure
+```text
+├── css/
+│   └── style.css      # Custom responsive styling
+├── js/
+│   └── script.js     # Countdown logic and DOM manipulation
+└── index.html         # Main project structure
