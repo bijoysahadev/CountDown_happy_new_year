@@ -11,22 +11,31 @@ const monthNames = [
 const dayName=[
    "Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"
 ]
-function countdown (){
-     let date=new Date();
-   //   
-     let h=date.getHours();
-     h=h%12
-     h = h ? h : 12;
-   //   
-    days.innerHTML=dayName[date.getDay()];
-    Hours.innerHTML=h;
-    Minutes.innerHTML=(date.getMinutes());
-    Seconds.innerHTML=(date.getSeconds());
-    Months.innerHTML = monthNames[date.getMonth()];
+function countdown() {
+    let date = new Date();
 
-    
-   
-    year.innerHTML=(date.getFullYear())
+    // 1. Handle Hours (24h to 12h conversion)
+    let h = date.getHours();
+    h = h % 12;
+    h = h ? h : 12;
+    // Add "0" padding for hours
+    let displayH = h < 10 ? "0" + h : h;
+
+    // 2. Handle Minutes (Padding)
+    let m = date.getMinutes();
+    let displayM = m < 10 ? "0" + m : m;
+
+    // 3. Handle Seconds (Padding)
+    let s = date.getSeconds();
+    let displayS = s < 10 ? "0" + s : s;
+
+    // 4. Update the HTML
+    days.innerHTML = dayName[date.getDay()];
+    Hours.innerHTML = displayH;    // Use the padded version
+    Minutes.innerHTML = displayM;  // Use the padded version
+    Seconds.innerHTML = displayS;  // Use the padded version
+    Months.innerHTML = monthNames[date.getMonth()];
+    year.innerHTML = date.getFullYear();
 }
 countdown()
 setInterval(()=>{
